@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 Oyunlar Hack Hesabım</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            background: rgba(15, 15, 25, 0.95);
+            border: 2px solid #00d2d3;
+            padding: 20px;
+            border-radius: 18px;
+            width: 100%;
+            max-width: 380px;
+            box-shadow: 0 0 25px rgba(0, 210, 211, 0.4);
+            text-align: center;
+        }
+        /* En Üstteki Başlık */
+        .main-title-top {
+            background: linear-gradient(135deg, #ff4757, #ff6b81);
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 8px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 4px 10px rgba(255, 71, 87, 0.4);
+        }
+        .game-selector {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 15px;
+        }
+        .game-btn {
+            background: #1e272e;
+            border: 2px solid #2f3542;
+            border-radius: 12px;
+            padding: 8px 4px;
+            width: 31%;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .game-btn.active {
+            border-color: #ff4757;
+            background: #2f3542;
+            transform: scale(1.05);
+        }
+        /* Emojilerle Garanti Çözüm (Resim Kırılma Derdine Son) */
+        .game-icon {
+            font-size: 24px;
+            margin-bottom: 2px;
+        }
+        .game-btn span {
+            font-size: 9px;
+            display: block;
+            font-weight: bold;
+            color: #dcdde1;
+        }
+        h2 {
+            color: #00d2d3;
+            font-size: 18px;
+            margin: 10px 0 5px 0;
+            text-transform: uppercase;
+        }
+        .subtitle {
+            font-size: 11px;
+            color: #a4b0be;
+            margin-bottom: 15px;
+        }
+        .input-box {
+            text-align: left;
+            margin-bottom: 12px;
+        }
+        label {
+            font-size: 12px;
+            color: #fffa65;
+            display: block;
+            margin-bottom: 4px;
+        }
+        input, select {
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #718093;
+            background: #1e272e;
+            color: white;
+            box-sizing: border-box;
+            font-size: 13px;
+        }
+        button.main-btn {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, #ff4757, #ff6b81);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(255, 71, 87, 0.5);
+            margin-top: 5px;
+        }
+        button.main-btn:active {
+            transform: scale(0.98);
+        }
+        #logBox {
+            margin-top: 15px;
+            background: #111;
+            padding: 10px;
+            border-radius: 8px;
+            font-size: 12px;
+            border: 1px solid #00d2d3;
+            text-align: left;
+            min-height: 45px;
+            max-height: 100px;
+            overflow-y: auto;
+        }
+        .hidden {
+            display: none;
+        }
+        .live-ticker {
+            background: #2ed573;
+            color: #000;
+            font-size: 10px;
+            font-weight: bold;
+            padding: 5px;
+            border-radius: 4px;
+            margin-bottom: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- İstediğin Üst Başlık -->
+        <div class="main-title-top">🎮 2026 Oyunlar Hack Hesabım</div>
+
+        <div class="live-ticker" id="ticker">Sistem Durumu: Çevrimiçi 🟢</div>
+        
+        <!-- Oyun Seçme Butonları (Fotoğraf yerine net görünen ikonlar eklendi) -->
+        <div class="game-selector">
+            <div class="game-btn active" id="btn-bs" onclick="selectGame('Brawl Stars', 'Elmas')">
+                <div class="game-icon">⭐</div>
+                <span>Brawl Stars</span>
+            </div>
+            <div class="game-btn" id="btn-pubg" onclick="selectGame('PUBG Mobile', 'UC')">
+                <div class="game-icon">🪖</div>
+                <span>PUBG Mobile</span>
+            </div>
+            <div class="game-btn" id="btn-cg" onclick="selectGame('Chicken Gun', 'Para')">
+                <div class="game-icon">🐔</div>
+                <span>Chicken Gun</span>
+            </div>
+        </div>
+
+        <h2 id="panelTitle">Brawl Stars Paneli</h2>
+        <div class="subtitle" id="panelSub">Güvenli Elmas Yükleme Aracı</div>
+
+        <div class="input-box">
+            <label id="labelUser">Oyuncu Adı veya ID</label>
+            <input type="text" id="user" placeholder="Kullanıcı adını yaz...">
+        </div>
+
+        <div class="input-box">
+            <label id="labelAmount">Miktar Seç</label>
+            <select id="amount">
+                <option value="50000">50,000 Birim</option>
+                <option value="100000">100,000 Birim</option>
+                <option value="SINIRSIZ">SINIRSIZ VIP</option>
+            </select>
+        </div>
+
+        <button class="main-btn" id="startBtn" onclick="runFakeHack()">HİLEYİ BAŞLAT</button>
+
+        <div id="logBox" class="hidden">
+            <div id="logText">Bağlantı bekleniyor...</div>
+        </div>
+    </div>
+
+    <script>
+        let currentGame = "Brawl Stars";
+        let currencyType = "Elmas";
+
+        function selectGame(gameName, currency) {
+            currentGame = gameName;
+            currencyType = currency;
+            
+            document.querySelectorAll('.game-btn').forEach(b => b.classList.remove('active'));
+            if(gameName === 'Brawl Stars') document.getElementById('btn-bs').classList.add('active');
+            if(gameName === 'PUBG Mobile') document.getElementById('btn-pubg').classList.add('active');
+            if(gameName === 'Chicken Gun') document.getElementById('btn-cg').classList.add('active');
+
+            document.getElementById("panelTitle").innerText = gameName + " Paneli";
+            document.getElementById("panelSub").innerText = "Güvenli " + currency + " Yükleme Aracı";
+            document.getElementById("labelAmount").innerText = currency + " Miktarı Seç";
+        }
+
+        const randomNames = ["Kral_07", "ProGamer", "TavukçuReis", "ÖlümMakinesi", "BrawlKing", "UC_Avcisi"];
+        setInterval(() => {
+            let rName = randomNames[Math.floor(Math.random() * randomNames.length)];
+            document.getElementById("ticker").innerText = "Son İşlem: " + rName + " başarıyla kaynak yükledi! 🟢";
+        }, 3500);
+
+        function runFakeHack() {
+            const user = document.getElementById("user").value.trim();
+            const amount = document.getElementById("amount").value;
+            const btn = document.getElementById("startBtn");
+            const logBox = document.getElementById("logBox");
+            const logText = document.getElementById("logText");
+
+            if(user === "") {
+                alert("Lütfen önce oyuncu adını yaz kral!");
+                return;
+            }
+
+            btn.style.display = "none";
+            logBox.classList.remove("hidden");
+
+            logText.innerHTML = "> " + currentGame + " sunucularına bağlanılıyor...<br>";
+
+            setTimeout(() => {
+                logText.innerHTML += "> '" + user + "' hedef hesabı doğrulandı!<br>";
+            }, 1500);
+
+            setTimeout(() => {
+                logText.innerHTML += "> " + amount + " " + currencyType + " hesaba aktarılıyor...<br>";
+            }, 3500);
+
+            setTimeout(() => {
+                logText.innerHTML += "> Güvenlik duvarı atlanıyor...<br>";
+            }, 5500);
+
+            setTimeout(() => {
+                logText.innerHTML = "<b style='color:#ff4757; font-size:13px;'>🚨 DUR! YALANLANMA VAKTİ: BUNLARIN HEPSİ SAHTEEE! İNANMAYIN, VİDEO ÇEKİYORUZ KHGAAK! 😂🎥🔥</b>";
+                logBox.style.borderColor = "#ff4757";
+            }, 7500);
+        }
+    </script>
+</body>
+  </html>
+
